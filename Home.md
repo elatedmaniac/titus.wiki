@@ -8,11 +8,17 @@ network.
 
 Titus is an operator-configured system for one host, not a hosted service.
 
-[![Semgrep](https://github.com/elatedmaniac/titus/actions/workflows/semgrep.yml/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/semgrep.yml)
-[![SAST: Semgrep](https://img.shields.io/badge/SAST-Semgrep-0a8f6b)](https://github.com/elatedmaniac/titus/wiki/linting)
-[![lint: ruff, mypy, clippy](https://img.shields.io/badge/lint-ruff%20%7C%20mypy%20%7C%20clippy-4b6cb7)](https://github.com/elatedmaniac/titus/wiki/linting)
-[![sandbox: gVisor](https://img.shields.io/badge/sandbox-gVisor-5a5a5a)](https://github.com/elatedmaniac/titus/wiki/SYSTEM)
-[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/elatedmaniac/titus/blob/main/LICENSE)
+| | Status |
+|---|---|
+| **Security** | [![Semgrep](https://github.com/elatedmaniac/titus/actions/workflows/semgrep.yml/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/semgrep.yml) [![SAST](https://github.com/elatedmaniac/titus/actions/workflows/sast.yml/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/sast.yml) [![CodeQL](https://github.com/elatedmaniac/titus/actions/workflows/github-code-scanning/codeql/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/github-code-scanning/codeql) [![Secrets](https://github.com/elatedmaniac/titus/actions/workflows/secrets.yml/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/secrets.yml) [![Containers](https://github.com/elatedmaniac/titus/actions/workflows/containers.yml/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/containers.yml) [![Dependency review](https://github.com/elatedmaniac/titus/actions/workflows/dependency-review.yml/badge.svg?event=pull_request)](https://github.com/elatedmaniac/titus/actions/workflows/dependency-review.yml) [![Fuzz](https://github.com/elatedmaniac/titus/actions/workflows/fuzz.yml/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/fuzz.yml) |
+| **Build, lint and test** | [![Rust](https://github.com/elatedmaniac/titus/actions/workflows/rust.yml/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/rust.yml) [![Go](https://github.com/elatedmaniac/titus/actions/workflows/go.yml/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/go.yml) [![pre-commit: ruff, mypy, clippy](https://img.shields.io/badge/pre--commit-ruff%20%7C%20mypy%20%7C%20clippy-4b6cb7)](https://github.com/elatedmaniac/titus/wiki/linting) |
+| **Docs and site** | [![Wiki](https://github.com/elatedmaniac/titus/actions/workflows/wiki.yml/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/wiki.yml) [![Pages](https://github.com/elatedmaniac/titus/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/elatedmaniac/titus/actions/workflows/pages.yml) |
+| **Project** | [![sandbox: gVisor](https://img.shields.io/badge/sandbox-gVisor-5a5a5a)](https://github.com/elatedmaniac/titus/wiki/SYSTEM) [![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/elatedmaniac/titus/blob/main/LICENSE) |
+
+Each workflow badge is the live result of its last run on `main`; dependency review runs only
+on pull requests, so its badge is the latest of those. The Rust and Go workflows run the
+formatter, linter and tests of their image builds. The pre-commit badge is not a workflow: it
+names the linters that run before a commit ([linting and static analysis](https://github.com/elatedmaniac/titus/wiki/linting)).
 
 **[Documentation wiki](https://github.com/elatedmaniac/titus/wiki)** ·
 [Docs index](https://github.com/elatedmaniac/titus/wiki/INDEX) · [System reference](https://github.com/elatedmaniac/titus/wiki/SYSTEM) · [Tests](https://github.com/elatedmaniac/titus/wiki/TESTS)

@@ -34,7 +34,6 @@
 - [Rules workbench API (`/api/rules/*`)](https://github.com/elatedmaniac/titus/wiki/vscode-extension-rules-api)
 - [Tests](https://github.com/elatedmaniac/titus/wiki/TESTS)
 - [The control plane](https://github.com/elatedmaniac/titus/wiki/control-plane)
-- [Work items: control-plane API contract (phase 2)](https://github.com/elatedmaniac/titus/wiki/work-items-api)
 - [Workload credentials](https://github.com/elatedmaniac/titus/wiki/workload-credentials)
 
 **Runbook**
@@ -70,5 +69,11 @@
 - [Production graph and inference broker](https://github.com/elatedmaniac/titus/wiki/legacy-data-broker)
 - [Test suite review — 2026-11-03](https://github.com/elatedmaniac/titus/wiki/test-review-2026-11-03)
 - [Tiered tool surface: plan and evaluation](https://github.com/elatedmaniac/titus/wiki/tool-routing-plan)
+
+</details>
+
+<details><summary><b>Superseded</b></summary>
+
+- [Work items: control-plane API contract (phase 2)](https://github.com/elatedmaniac/titus/wiki/work-items-api)
 
 </details>

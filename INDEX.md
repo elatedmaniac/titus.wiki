@@ -44,7 +44,6 @@ Set a doc's kind with `<!-- kind: runbook -->` near its top.
 | [Owned PostgreSQL databases](https://github.com/elatedmaniac/titus/wiki/postgres-resources) `docs/postgres-resources.md` | The control plane provisions one PostgreSQL 18 container and one volume per `database` resource. |
 | [Datastore tool catalog and approvals](https://github.com/elatedmaniac/titus/wiki/tool-catalog) `docs/tool-catalog.md` | The control plane's identity service (port 8110, formerly discord-link) owns two things for the agent's datastore tools, the 19 RAG, graph and ticket tools: |
 | [Malware hash gate (VirusTotal)](https://github.com/elatedmaniac/titus/wiki/virustotal-scanning) `docs/virustotal-scanning.md` | Every file that enters the RAG corpus (multipart upload, URL ingest, feeds, rag-mcp, reingest, and Discord attachments) is checked by **SHA-256 lookup against VirusTotal v3 before it is parsed**. |
-| [Work items: control-plane API contract (phase 2)](https://github.com/elatedmaniac/titus/wiki/work-items-api) `docs/work-items-api.md` | This is the contract between the control-plane work store (Rust) and its callers (the Discord bot tools and `/ticket` commands). |
 | [Workload credentials](https://github.com/elatedmaniac/titus/wiki/workload-credentials) `docs/workload-credentials.md` | Static shared secrets between internal services are replaced by short-lived, audience-bound workload tokens issued by the control plane. |
 | [Keys API (`/api/keys`)](https://github.com/elatedmaniac/titus/wiki/vscode-extension-keys-api) `vscode-extension/docs/keys-api.md` | The contract between the extension's *Set an API key…* / *Remove an API key…* commands (`src/api.ts`, `src/types.ts`) and the bot's `app/keys_api.py` (docs/byok.md). |
 | [Rules workbench API (`/api/rules/*`)](https://github.com/elatedmaniac/titus/wiki/vscode-extension-rules-api) `vscode-extension/docs/rules-api.md` | The contract between the VS Code Rules panel (`src/api.ts`, `src/types.ts`) and the bot's `app/rules_api.py`. |
@@ -85,6 +84,12 @@ Set a doc's kind with `<!-- kind: runbook -->` near its top.
 | [Data broker deployment](https://github.com/elatedmaniac/titus/wiki/legacy-data-broker-legacy-google-fixture) `docs/legacy-data-broker/legacy-google-fixture.md` | Historical record only. |
 | [Test suite review — 2026-11-03](https://github.com/elatedmaniac/titus/wiki/test-review-2026-11-03) `docs/test-review-2026-11-03.md` | A rigorous review of every test indexed in `TESTS.md` (plus the ones that were not) for applicability (does the subject still exist / run), efficacy (would it fail on a regression), consolidation, and what belongs in th… |
 | [Tiered tool surface: plan and evaluation](https://github.com/elatedmaniac/titus/wiki/tool-routing-plan) `docs/tool-routing-plan.md` | Built: the tiered surface is `discord-bot/app/tool_provider.py` (the `flat\|tiered` gate in [SYSTEM.md](https://github.com/elatedmaniac/titus/wiki/SYSTEM)). |
+
+## Superseded
+
+| doc | about |
+|---|---|
+| [Work items: control-plane API contract (phase 2)](https://github.com/elatedmaniac/titus/wiki/work-items-api) `docs/work-items-api.md` | This is the contract between the control-plane work store (Rust) and its callers (the Discord bot tools and `/ticket` commands). |
 
 ---
 
